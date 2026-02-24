@@ -1,0 +1,277 @@
+{
+    "storage": {
+        "path": "/path/to/storage/oryza_sativa/"
+    },
+    "pangenome": {
+        "species": {
+            "name": "Oryza sativa",
+            "tax_id": "4530"
+        },
+        "genomes": [
+            {
+                "name": "02428",
+                "directory": "./02428/v1.0/",
+                "cds": "02428.IGDBv1.Allset.cds.fasta",
+                "gff": "02428.IGDBv1.Allset.gff",
+                "proteins": "02428.IGDBv1.Allset.pros.fasta",
+                "genome": "02428.genome"
+            },
+            {
+                "name": "9311",
+                "directory": "./9311/v1.0/",
+                "cds": "9311.IGDBv1.Allset.cds.fasta",
+                "gff": "9311.IGDBv1.Allset.gff",
+                "proteins": "9311.IGDBv1.Allset.pros.fasta",
+                "genome": "9311.genome"
+            },
+            {
+                "name": "Basmati1",
+                "directory": "./Basmati1/v1.0/",
+                "cds": "Basmati1.IGDBv1.Allset.cds.fasta",
+                "gff": "Basmati1.IGDBv1.Allset.gff",
+                "proteins": "Basmati1.IGDBv1.Allset.pros.fasta",
+                "genome": "Basmati1.genome"
+            },
+            {
+                "name": "CG14",
+                "directory": "./CG14/v1.0/",
+                "cds": "CG14.IGDBv1.Allset.cds.fasta",
+                "gff": "CG14.IGDBv1.Allset.gff",
+                "proteins": "CG14.IGDBv1.Allset.pros.fasta",
+                "genome": "CG14.genome"
+            },
+            {
+                "name": "CN1",
+                "directory": "./CN1/v1.0/",
+                "cds": "CN1.IGDBv1.Allset.cds.fasta",
+                "gff": "CN1.IGDBv1.Allset.gff",
+                "proteins": "CN1.IGDBv1.Allset.pros.fasta",
+                "genome": "CN1.genome"
+            },
+            {
+                "name": "D62",
+                "directory": "./D62/v1.0/",
+                "cds": "D62.IGDBv1.Allset.cds.fasta",
+                "gff": "D62.IGDBv1.Allset.gff",
+                "proteins": "D62.IGDBv1.Allset.pros.fasta",
+                "genome": "D62.genome"
+            },
+            {
+                "name": "DG",
+                "directory": "./DG/v1.0/",
+                "cds": "DG.IGDBv1.Allset.cds.fasta",
+                "gff": "DG.IGDBv1.Allset.gff",
+                "proteins": "DG.IGDBv1.Allset.pros.fasta",
+                "genome": "DG.genome"
+            },
+            {
+                "name": "DHX2",
+                "directory": "./DHX2/v1.0/",
+                "cds": "DHX2.IGDBv1.Allset.cds.fasta",
+                "gff": "DHX2.IGDBv1.Allset.gff",
+                "proteins": "DHX2.IGDBv1.Allset.pros.fasta",
+                "genome": "DHX2.genome"
+            },
+            {
+                "name": "FH838",
+                "directory": "./FH838/v1.0/",
+                "cds": "FH838.IGDBv1.Allset.cds.fasta",
+                "gff": "FH838.IGDBv1.Allset.gff",
+                "proteins": "FH838.IGDBv1.Allset.pros.fasta",
+                "genome": "FH838.genome"
+            },
+            {
+                "name": "FS32",
+                "directory": "./FS32/v1.0/",
+                "cds": "FS32.IGDBv1.Allset.cds.fasta",
+                "gff": "FS32.IGDBv1.Allset.gff",
+                "proteins": "FS32.IGDBv1.Allset.pros.fasta",
+                "genome": "FS32.genome"
+            },
+            {
+                "name": "G46",
+                "directory": "./G46/v1.0/",
+                "cds": "G46.IGDBv1.Allset.cds.fasta",
+                "gff": "G46.IGDBv1.Allset.gff",
+                "proteins": "G46.IGDBv1.Allset.pros.fasta",
+                "genome": "G46.genome"
+            },
+            {
+                "name": "G630",
+                "directory": "./G630/v1.0/",
+                "cds": "G630.IGDBv1.Allset.cds.fasta",
+                "gff": "G630.IGDBv1.Allset.gff",
+                "proteins": "G630.IGDBv1.Allset.pros.fasta",
+                "genome": "G630.genome"
+            },
+            {
+                "name": "G8",
+                "directory": "./G8/v1.0/",
+                "cds": "G8.IGDBv1.Allset.cds.fasta",
+                "gff": "G8.IGDBv1.Allset.gff",
+                "proteins": "G8.IGDBv1.Allset.pros.fasta",
+                "genome": "G8.genome"
+            },
+            {
+                "name": "II32",
+                "directory": "./II32/v1.0/",
+                "cds": "II32.IGDBv1.Allset.cds.fasta",
+                "gff": "II32.IGDBv1.Allset.gff",
+                "proteins": "II32.IGDBv1.Allset.pros.fasta",
+                "genome": "II32.genome"
+            },
+            {
+                "name": "IR64",
+                "directory": "./IR64/v1.0/",
+                "cds": "IR64.IGDBv1.Allset.cds.fasta",
+                "gff": "IR64.IGDBv1.Allset.gff",
+                "proteins": "IR64.IGDBv1.Allset.pros.fasta",
+                "genome": "IR64.genome"
+            },
+            {
+                "name": "J4155",
+                "directory": "./J4155/v1.0/",
+                "cds": "J4155.IGDBv1.Allset.cds.fasta",
+                "gff": "J4155.IGDBv1.Allset.gff",
+                "proteins": "J4155.IGDBv1.Allset.pros.fasta",
+                "genome": "J4155.genome"
+            },
+            {
+                "name": "KY131",
+                "directory": "./KY131/v1.0/",
+                "cds": "KY131.IGDBv1.Allset.cds.fasta",
+                "gff": "KY131.IGDBv1.Allset.gff",
+                "proteins": "KY131.IGDBv1.Allset.pros.fasta",
+                "genome": "KY131.genome"
+            },
+            {
+                "name": "Kosh",
+                "directory": "./Kosh/v1.0/",
+                "cds": "Kosh.IGDBv1.Allset.cds.fasta",
+                "gff": "Kosh.IGDBv1.Allset.gff",
+                "proteins": "Kosh.IGDBv1.Allset.pros.fasta",
+                "genome": "Kosh.genome"
+            },
+            {
+                "name": "LJ",
+                "directory": "./LJ/v1.0/",
+                "cds": "LJ.IGDBv1.Allset.cds.fasta",
+                "gff": "LJ.IGDBv1.Allset.gff",
+                "proteins": "LJ.IGDBv1.Allset.pros.fasta",
+                "genome": "LJ.genome"
+            },
+            {
+                "name": "Lemont",
+                "directory": "./Lemont/v1.0/",
+                "cds": "Lemont.IGDBv1.Allset.cds.fasta",
+                "gff": "Lemont.IGDBv1.Allset.gff",
+                "proteins": "Lemont.IGDBv1.Allset.pros.fasta",
+                "genome": "Lemont.genome"
+            },
+            {
+                "name": "MSU",
+                "directory": "./MSU/v1.0/",
+                "cds": "MSU.IGDBv1.Allset.cds.fasta",
+                "gff": "MSU.IGDBv1.Allset.gff",
+                "proteins": "MSU.IGDBv1.Allset.pros.fasta",
+                "genome": "MSU.genome"
+            },
+            {
+                "name": "N22",
+                "directory": "./N22/v1.0/",
+                "cds": "N22.IGDBv1.Allset.cds.fasta",
+                "gff": "N22.IGDBv1.Allset.gff",
+                "proteins": "N22.IGDBv1.Allset.pros.fasta",
+                "genome": "N22.genome"
+            },
+            {
+                "name": "NamRoo",
+                "directory": "./NamRoo/v1.0/",
+                "cds": "NamRoo.IGDBv1.Allset.cds.fasta",
+                "gff": "NamRoo.IGDBv1.Allset.gff",
+                "proteins": "NamRoo.IGDBv1.Allset.pros.fasta",
+                "genome": "NamRoo.genome"
+            },
+            {
+                "name": "R498",
+                "directory": "./R498/v1.0/",
+                "cds": "R498.IGDBv1.Allset.cds.fasta",
+                "gff": "R498.IGDBv1.Allset.gff",
+                "proteins": "R498.IGDBv1.Allset.pros.fasta",
+                "genome": "R498.genome"
+            },
+            {
+                "name": "R527",
+                "directory": "./R527/v1.0/",
+                "cds": "R527.IGDBv1.Allset.cds.fasta",
+                "gff": "R527.IGDBv1.Allset.gff",
+                "proteins": "R527.IGDBv1.Allset.pros.fasta",
+                "genome": "R527.genome"
+            },
+            {
+                "name": "S548",
+                "directory": "./S548/v1.0/",
+                "cds": "S548.IGDBv1.Allset.cds.fasta",
+                "gff": "S548.IGDBv1.Allset.gff",
+                "proteins": "S548.IGDBv1.Allset.pros.fasta",
+                "genome": "S548.genome"
+            },
+            {
+                "name": "TM",
+                "directory": "./TM/v1.0/",
+                "cds": "TM.IGDBv1.Allset.cds.fasta",
+                "gff": "TM.IGDBv1.Allset.gff",
+                "proteins": "TM.IGDBv1.Allset.pros.fasta",
+                "genome": "TM.genome"
+            },
+            {
+                "name": "Tumba",
+                "directory": "./Tumba/v1.0/",
+                "cds": "Tumba.IGDBv1.Allset.cds.fasta",
+                "gff": "Tumba.IGDBv1.Allset.gff",
+                "proteins": "Tumba.IGDBv1.Allset.pros.fasta",
+                "genome": "Tumba.genome"
+            },
+            {
+                "name": "WSSM",
+                "directory": "./WSSM/v1.0/",
+                "cds": "WSSM.IGDBv1.Allset.cds.fasta",
+                "gff": "WSSM.IGDBv1.Allset.gff",
+                "proteins": "WSSM.IGDBv1.Allset.pros.fasta",
+                "genome": "WSSM.genome"
+            },
+            {
+                "name": "Y3551",
+                "directory": "./Y3551/v1.0/",
+                "cds": "Y3551.IGDBv1.Allset.cds.fasta",
+                "gff": "Y3551.IGDBv1.Allset.gff",
+                "proteins": "Y3551.IGDBv1.Allset.pros.fasta",
+                "genome": "Y3551.genome"
+            },
+            {
+                "name": "Y58S",
+                "directory": "./Y58S/v1.0/",
+                "cds": "Y58S.IGDBv1.Allset.cds.fasta",
+                "gff": "Y58S.IGDBv1.Allset.gff",
+                "proteins": "Y58S.IGDBv1.Allset.pros.fasta",
+                "genome": "Y58S.genome"
+            },
+            {
+                "name": "YX1",
+                "directory": "./YX1/v1.0/",
+                "cds": "YX1.IGDBv1.Allset.cds.fasta",
+                "gff": "YX1.IGDBv1.Allset.gff",
+                "proteins": "YX1.IGDBv1.Allset.pros.fasta",
+                "genome": "YX1.genome"
+            },
+            {
+                "name": "ZH11",
+                "directory": "./ZH11/v1.0/",
+                "cds": "ZH11.IGDBv1.Allset.cds.fasta",
+                "gff": "ZH11.IGDBv1.Allset.gff",
+                "proteins": "ZH11.IGDBv1.Allset.pros.fasta",
+                "genome": "ZH11.genome"
+            }
+        ]
+    }
+}

@@ -1,0 +1,33 @@
+
+# solanum
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/solanum_lycopersicum/ --output ./pangenomes_config/andres/pangenome_config.solanum_lycopersicum.json  --subdir ITAG5.0 --cds .cds.fa --proteins .pep.fa --gff .gff3 --genome .fasta --species "solanum lycopersicum" --taxid 4081
+
+# brassica napus
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/brassica_napus/ --output ./pangenomes_config/andres/pangenome_config.brassica_napus.json --subdir v1.0 --cds .cds --proteins .pep --gff .gff3 --genome genome.fa --species "brassica napus" --taxid 3708
+
+# oryza sativa
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/oryza_sativa --output ./pangenomes_config/andres/pangenome_config.oryza_sativa.json --subdir v1.0 --cds .cds.fasta --proteins .pros.fasta --gff .gff --genome .genome --species "oryza sativa" --taxid 4530
+
+# hordeum vulgare
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/hordeum_vulgare/andres --output ./pangenomes_config/andres/pangenome_config.hordeum_vulgare.json --subdir v1 --cds .cds.fasta --proteins .protein.fasta --gff .gff --genome pseudomolecule_v1.fasta --species "hordeum vulgare" --taxid 4513
+
+# carya
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/carya_illinoinensis/ --output ./pangenomes_config/andres/pangenome_config.carya_illinoinensis.json --subdir v1.1 --cds .cds.fa --proteins .protein.fa --gff .gff3 --genome .fa --species "Carya illinoinensis" --taxid 32201
+
+# brachypodium
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/brachipodium_distachyon/andres/ --output ./pangenomes_config/andres/pangenome_config.brachipodium_distachyon.json --subdir v1 --cds .cds.fa --proteins .protein.fa --gff .gff3 --genome .fa --species "brachypodium distachyon" --taxid 15368
+
+# candida
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/non_plant/fungi/candida_albicans --output ./pangenomes_config/andres/pangenome_config.candida_albicans.json --cds cds_from_genomic.fna --proteins protein.faa --gff genomic.gff --genome genomic.fna --species "candida albicans" --taxid 5476
+
+# Saccharomyces cerevisiae
+php code/util/generate_pangenome_json.php --input  /group/plaza/data/annotation/genomes/original_download/non_plant/fungi/saccharomyces_cerevisiae/ --output ./pangenomes_config/andres/pangenome_config.saccharomyces_cerevisiae.json --cds cds_from_genomic.fna --proteins protein.faa --gff genomic.gff --genome YJM270_v1_genomic.fna --species "saccharomyces cerevisiae" --taxid 4932
+
+# mus musculus
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/non_plant/animals/mus_musculus --output ./pangenomes_config/andres/pangenome_config.mus_musculus.json --subdir v1.110 --cds .cds.all.fa --proteins .pep.all.fa --gff .gff3 --genome dna.toplevel.fa --species "mus musculus" --taxid 10090
+
+# drosophila
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/non_plant/animals/drosophila/ --output ./pangenomes_config/andres/pangenome_config.drosophila.json --cds CDS-r1.3.fasta --proteins translation-r1.3.fasta --gff .gff --genome chromosome-r1.3.fasta --species drosophila --taxid 7215
+
+# canis
+php code/util/generate_pangenome_json.php --input /group/plaza/data/annotation/genomes/original_download/non_plant/animals/canis_lupus/ --output ./pangenomes_config/andres/pangenome_config.canis_lupus.json --cds cds_from_genomic.fna --proteins protein.faa --gff genomic.gff --genome genomic.fna --species "canis lupus" --taxid 9615

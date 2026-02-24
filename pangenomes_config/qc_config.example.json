@@ -1,0 +1,24 @@
+{
+	"qc":{
+		"busco":{
+			"enabled":true,
+			"settings":{
+				"database":"viridiplantae_odb10"
+			}
+		},
+		"omark":{
+			"enabled":false,
+			"settings":{
+				"url":"https://omabrowser.org/All/",
+				"database":"Viridiplantae",
+				"ete3_base":"https://ftp.psb.ugent.be/pub/ELIXIR/E-PAN/software/OMArk/taxa.sqlite.gz",
+				"ete3_traverse":"https://ftp.psb.ugent.be/pub/ELIXIR/E-PAN/software/OMArk/taxa.sqlite.traverse.pkl.gz"
+			}
+		}
+	},
+	"phylogeny":{
+		"enabled":false,
+		"data":"omark",
+		"diamond":"--faster --evalue 0.005 --quiet"
+	}
+}
